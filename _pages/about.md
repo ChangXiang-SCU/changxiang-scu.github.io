@@ -17,7 +17,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-Hi! I'm **Xiang Chang (畅想)**, a PhD student in **Robotics and Autonomous Systems** at **The Hong Kong University of Science and Technology (Guangzhou)**, advised by **Prof. Dengbo He** and co-advised by **Prof. Jun Ma**. I received dual M.S. degrees from **Cornell Tech** in 2026, where I worked with **Prof. Wendy Ju** and **Prof. Angelique Taylor**, and I was a visiting student researcher at **Stanford University** in summer 2025.
+Hi! I'm **Xiang Chang (畅想)**, a PhD student in **Robotics and Autonomous Systems** at **The Hong Kong University of Science and Technology (Guangzhou)**, advised by **Prof. Dengbo He** and co-advised by **Prof. Qiang Huang**. I received dual M.S. degrees from **Cornell Tech** in 2026, where I worked with **Prof. Wendy Ju** and **Prof. Angelique Taylor**, and I was a visiting student researcher at **Stanford University** in summer 2025.
 
 I study how people interact with automated and robotic systems in safety-critical settings, especially **autonomous vehicles**. My work spans four threads:  
 1) **Human factors and safety of automated driving**: how drivers, passengers, and pedestrians perceive, predict, and calibrate trust in AVs and robotaxis;  
@@ -262,7 +262,6 @@ Zhijie Yi\*, **Xiang Chang\***, Yueteng Yu, Xinyu Yang, Junrong Lu, Yiyao Liu, Y
 
 ### Under Review
 
-- **Social Situation Awareness in Driver-Pedestrian Interactions.** **Xiang Chang**, Stacey Li, David Goedicke, Chishang "Mario" Yang, Patrick Lo, Almog Sharon, Avi Parush, Wendy Ju, and Debargha Dey.
 - **From Human Teams to Human-Robot Teams: A Systematic Review of Situation Awareness Measurement Methods.** **Xiang Chang**, Zhijie Yi, Jinghao Huang, Chenglin Liu, Yueteng Yu, Zhenyu Wang, Yan Zhang, Jiyao Wang, and Dengbo He.
 - **Supporting Simulated Resuscitation Teams with Multimodal Robotic Feedback: A Qualitative Study of a Robotic Crash Cart.** **Xiang Chang**.
 - **FADEx: Function-Aware and Expression-Prioritized Construction of a Motion Prototype Library for Robot Comforting.** Ziyi Chen\*, **Xiang Chang\***, Junshi Luo, Dengbo He, Yuyang Wang, S. W. Ricky Lee, and Chencheng Dong.
@@ -315,15 +314,15 @@ Real-time integration of Tobii XR eye tracking and Polar PPG with synchronized e
 
 <span class='anchor' id='educations'></span>
 # 📖 Education
-- *Sept. 2026 – Present*, **The Hong Kong University of Science and Technology (Guangzhou)**, Ph.D. in Robotics and Autonomous Systems. Advisor: Prof. Dengbo He; Co-advisor: Prof. Jun Ma.
+- *Sept. 2026 – Present*, **The Hong Kong University of Science and Technology (Guangzhou)**, Ph.D. in Robotics and Autonomous Systems. Advisor: Prof. Dengbo He; Co-advisor: Prof. Qiang Huang.
 - *Jun. 2025 – Aug. 2025*, **Stanford University**, Visiting Student Researcher. Advisors: Dr. Rebecca Currano and Prof. Mark Cutkosky.
-- *Aug. 2024 – May 2026*, **Cornell Tech (Cornell University)**, Jacobs Technion-Cornell Dual M.S. in Information Systems (Connective Media) and Applied Information Science (GPA: 4.0/4.3). Advisor: Prof. Wendy Ju.
+- *Aug. 2024 – May 2026*, **Cornell Tech (Cornell University)**, Jacobs Technion-Cornell Dual M.S. in Information Systems (Connective Media) and Applied Information Science (GPA: 3.87/4.3). Advisor: Prof. Wendy Ju.
 - *Sept. 2019 – July 2023*, **Sichuan University (SCU)**, B.M. in Information Resource Management (GPA: 3.75/4.0).
 
 <span class='anchor' id='experience'></span>
 # 💻 Research Experience
 - *Aug. 2024 – May 2026*, Graduate Researcher, **Cornell Tech**: AV–driver negotiation (Prof. Wendy Ju) and multi-agent robotic systems for emergency care (Prof. Angelique Taylor).
-- *Oct. 2023 – July 2024*, Research Assistant, **HKUST (Guangzhou)**, with Prof. Dengbo He and Prof. Mingming Fan: on-road pedestrian–robotaxi interaction and passenger trust.
+- *Oct. 2023 – Jan. 2025*, Research Assistant, **HKUST (Guangzhou)**, with Prof. Dengbo He and Prof. Mingming Fan: on-road pedestrian–robotaxi interaction and passenger trust.
 - *Mar. 2023 – Sept. 2023*, Research Intern, **Institute for AI Industry Research (AIR), Tsinghua University**, with Prof. Jiangtao Gong: gesture-based eHMI and a naturalistic-driving EEG dataset.
 - *Dec. 2022 – Mar. 2023*, Research Assistant, **OPPO Research Institute**.
 - *May 2022 – June 2023*, Research Intern, **HCI·X Lab**, with Prof. Ray LC and Prof. Xin Tong: online sign-language content creation in d/Deaf communities.
