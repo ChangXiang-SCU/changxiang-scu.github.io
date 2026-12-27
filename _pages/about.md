@@ -307,10 +307,10 @@ Real-time integration of Tobii XR eye tracking and Polar PPG with synchronized e
 
 <span class='anchor' id='honors-and-awards'></span>
 # 🎖 Honors and Awards
-- *2025* **Gary Marsden Travel Awards**, The ACM Special Interest Group on Computer-Human Interaction.
+- *2024* **Gary Marsden Travel Awards**, The ACM Special Interest Group on Computer-Human Interaction.
 - *2021* **Best Paper Award**, International Conference on Electronic Business (ICEB 2021).
 - *2021* **Uniqlo Scholarship for Academic Excellence**, SCU (5/10,000 in university).
-- *2019-2021* **Merit-based Scholarship**, SCU (Top 10% in department).
+- *2019-2022* **Merit-based Scholarship**, SCU (Top 10% in department).
 
 <span class='anchor' id='educations'></span>
 # 📖 Education
